@@ -161,7 +161,7 @@
         <div class="fila-precio">${precioHtml(d)}</div>
         ${d.descripcion ? `<h4>Descripción</h4><p class="texto">${escapar(d.descripcion)}</p>` : ""}
         ${talles.length ? `<h4>Talles disponibles</h4><p class="texto">${talles.map(escapar).join(" · ")}</p>` : ""}
-        ${numeroWhatsapp ? `<a class="boton boton-whatsapp boton-ancho" target="_blank" rel="noopener"
+        ${numeroWhatsapp ? `<a class="boton boton-negro boton-ancho" target="_blank" rel="noopener"
           href="${escapar(linkWhatsapp(`Hola ${tienda.nombre}! Me interesa el diseño "${d.nombre}".\n${location.origin}${location.pathname}${linkDiseno(d)}`))}">
           ${iconoWhatsapp} Consultar por WhatsApp</a>` : ""}
       </div>`;

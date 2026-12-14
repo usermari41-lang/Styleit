@@ -154,10 +154,8 @@ h1, h2, h3 { margin: 0; letter-spacing: -0.01em; }
   font: inherit; font-weight: 600; cursor: pointer;
 }
 .boton-negro { background: var(--texto); color: #fff; }
-.boton-negro:hover { background: #4A4340; }
-.boton-whatsapp { background: var(--whatsapp); border-color: var(--whatsapp); color: #fff; }
-.boton-whatsapp:hover { background: var(--whatsapp-oscuro); border-color: var(--whatsapp-oscuro); }
-.boton-ancho { width: 100%; margin-top: 26px; }
+.boton-negro:hover { background: #4A4340; border-color: #4A4340; }
+.boton-ancho { width: 100%; margin-top: 26px; letter-spacing: .02em; }
 .icono-wa { width: 20px; height: 20px; fill: currentColor; flex: none; }
 
 /* Botón flotante de WhatsApp */
