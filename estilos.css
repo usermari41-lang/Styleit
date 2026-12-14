@@ -56,10 +56,6 @@ h1, h2, h3 { margin: 0; letter-spacing: -0.01em; }
 .marca-nombre { font-size: 18px; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; }
 .marca-sub { font-size: 9px; letter-spacing: .28em; text-transform: uppercase; color: var(--suave); margin-top: 3px; }
 
-.menu { display: flex; gap: 22px; }
-.menu a { font-size: 13px; font-weight: 500; padding: 6px 0; border-bottom: 1px solid transparent; }
-.menu a:hover { border-color: var(--arena); }
-
 /* Portada (landing) */
 .portada { background: var(--gris); }
 .portada-fila { display: grid; gap: 28px; padding-top: 36px; padding-bottom: 36px; align-items: center; }
