@@ -8,6 +8,8 @@ window.TIENDA = {
   eslogan: "Elegí el diseño que más te guste.",
   // Texto de la barra negra de arriba (dejalo "" para ocultarla)
   anuncio: "Remeras personalizadas con tu diseño",
+  // Número de WhatsApp con código de país, sin + ni espacios
+  whatsapp: "595971189587",
   // Portada de la página
   portada: {
     etiqueta: "Nueva colección",

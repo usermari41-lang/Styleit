@@ -6,11 +6,13 @@
   --texto: #111111;
   --suave: #767676;
   --borde: #e5e5e5;
-  --estrella: #f5a623;
+  --whatsapp: #1fa855;
+  --whatsapp-oscuro: #178a45;
   --ancho: 1200px;
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
 
 body {
@@ -59,7 +61,7 @@ h1, h2, h3 { margin: 0; letter-spacing: -0.01em; }
 .portada-etiqueta { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--suave); }
 .portada h1 { font-size: clamp(30px, 6vw, 48px); line-height: 1.05; font-weight: 600; margin: 10px 0 14px; letter-spacing: -0.02em; }
 .portada p { color: var(--suave); margin: 0 0 24px; max-width: 420px; font-size: 15px; }
-.portada .boton { flex: none; }
+.portada-botones { display: flex; flex-wrap: wrap; gap: 10px; }
 .portada-fotos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .portada-foto { position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: var(--gris-foto); }
 .portada-foto img, .portada-foto svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
@@ -151,6 +153,23 @@ h1, h2, h3 { margin: 0; letter-spacing: -0.01em; }
 }
 .boton-negro { background: var(--texto); color: #fff; }
 .boton-negro:hover { background: #333; }
+.boton-whatsapp { background: var(--whatsapp); border-color: var(--whatsapp); color: #fff; }
+.boton-whatsapp:hover { background: var(--whatsapp-oscuro); border-color: var(--whatsapp-oscuro); }
+.boton-ancho { width: 100%; margin-top: 26px; }
+.icono-wa { width: 20px; height: 20px; fill: currentColor; flex: none; }
+
+/* Botón flotante de WhatsApp */
+.whatsapp-flotante {
+  position: fixed; right: 18px; bottom: 18px; z-index: 30;
+  width: 56px; height: 56px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--whatsapp); color: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,.22);
+  transition: transform .15s ease;
+}
+.whatsapp-flotante:hover { transform: scale(1.06); background: var(--whatsapp-oscuro); }
+.whatsapp-flotante .icono-wa { width: 30px; height: 30px; }
+.whatsapp-flotante[hidden] { display: none; }
 
 /* Pie */
 .pie { background: var(--gris); margin-top: 72px; padding: 40px 0 0; }

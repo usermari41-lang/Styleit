@@ -11,6 +11,8 @@ En `catalogo.js`, al principio (`TIENDA`):
 - `nombre`: el nombre de la marca.
 - `eslogan`: la frase debajo del título "Catálogo".
 - `anuncio`: el texto de la barra negra de arriba. Si lo dejás `""`, la barra no aparece.
+- `whatsapp`: número con código de país, sin `+` ni espacios (ej. `595971189587`). Se usa en el botón de la portada,
+  el botón flotante y el botón "Consultar por WhatsApp" de cada diseño. Si lo dejás `""`, los botones no aparecen.
 - `portada`: la etiqueta, el título grande y el texto de la portada, y en `destacados` los `id` de los 3 diseños que se muestran ahí.
 - `talles`: los talles que se muestran en cada producto.
 

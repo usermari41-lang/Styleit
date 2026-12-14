@@ -44,6 +44,12 @@
     if (img.tagName === "IMG" && img.hasAttribute("data-foto")) img.outerHTML = remeraDibujo();
   }, true);
 
+  // WhatsApp: abre el chat con un mensaje ya escrito.
+  const numeroWhatsapp = String(tienda.whatsapp || "").replace(/\D/g, "");
+  const linkWhatsapp = (texto) => `https://wa.me/${numeroWhatsapp}?text=${encodeURIComponent(texto)}`;
+  const iconoWhatsapp = document.querySelector(".icono-wa")?.outerHTML || "";
+  const mensajeGeneral = `Hola ${tienda.nombre}! Vi su catálogo y quiero consultar por una remera.`;
+
   const fotosDe = (item) => (Array.isArray(item.fotos) && item.fotos.length) ? item.fotos : (item.imagen ? [item.imagen] : []);
   const linkDiseno = (d) => `#diseno-${encodeURIComponent(d.id)}`;
 
@@ -59,6 +65,14 @@
   $("#portada-texto").textContent = tienda.portada?.texto || "";
   $("#pie-texto").textContent = tienda.portada?.texto || "";
   $("#pie-legal").textContent = `© ${new Date().getFullYear()} ${tienda.nombre}. Remeras personalizadas.`;
+
+  if (numeroWhatsapp) {
+    $("#portada-whatsapp").href = linkWhatsapp(mensajeGeneral);
+    $("#whatsapp-flotante").href = linkWhatsapp(mensajeGeneral);
+  } else {
+    $("#portada-whatsapp").hidden = true;
+    $("#whatsapp-flotante").hidden = true;
+  }
 
   // Portada: fotos de los diseños destacados (o los primeros).
   const destacados = (tienda.portada?.destacados || []).map((id) => disenos.find((d) => d.id === id)).filter(Boolean);
@@ -133,6 +147,9 @@
         <div class="fila-precio">${precioHtml(d)}</div>
         ${d.descripcion ? `<h4>Descripción</h4><p class="texto">${escapar(d.descripcion)}</p>` : ""}
         ${talles.length ? `<h4>Talles disponibles</h4><p class="texto">${talles.map(escapar).join(" · ")}</p>` : ""}
+        ${numeroWhatsapp ? `<a class="boton boton-whatsapp boton-ancho" target="_blank" rel="noopener"
+          href="${escapar(linkWhatsapp(`Hola ${tienda.nombre}! Me interesa el diseño "${d.nombre}".\n${location.origin}${location.pathname}${linkDiseno(d)}`))}">
+          ${iconoWhatsapp} Consultar por WhatsApp</a>` : ""}
       </div>`;
 
     const otros = disenos.filter((x) => x !== d)
