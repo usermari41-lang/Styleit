@@ -132,8 +132,7 @@
         <h1>${escapar(d.nombre)}</h1>
         <div class="fila-precio">${precioHtml(d)}</div>
         ${d.descripcion ? `<h4>Descripción</h4><p class="texto">${escapar(d.descripcion)}</p>` : ""}
-        ${talles.length ? `<h4>Talles</h4><div class="etiquetas">${talles.map((t) =>
-          `<span class="tag tag-talle">${escapar(t)}</span>`).join("")}</div>` : ""}
+        ${talles.length ? `<h4>Talles disponibles</h4><p class="texto">${talles.map(escapar).join(" · ")}</p>` : ""}
       </div>`;
 
     const otros = disenos.filter((x) => x !== d)

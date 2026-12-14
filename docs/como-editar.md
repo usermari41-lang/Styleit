@@ -48,6 +48,9 @@ La página se publica gratis con **GitHub Pages**:
 
 Ese es el link que le pasás al cliente o ponés en tu estado.
 
+Si cambiás `app.js`, `catalogo.js` o `estilos.css`, subí también el número `?v=` que aparece en `index.html`
+(por ejemplo de `?v=3` a `?v=4`). Así los celulares cargan la versión nueva y no una guardada.
+
 ## Links directos
 
 - Al catálogo: `.../Styleit/#catalogo`

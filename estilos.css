@@ -143,15 +143,6 @@ h1, h2, h3 { margin: 0; letter-spacing: -0.01em; }
 .detalle h4 span { font-weight: 400; color: var(--suave); }
 .detalle .texto { color: var(--suave); margin: 0; }
 
-.etiquetas { display: flex; flex-wrap: wrap; gap: 8px; }
-.tag {
-  display: inline-flex; align-items: center; gap: 8px;
-  min-height: 38px; padding: 0 12px;
-  border: 1px solid var(--borde); border-radius: 4px; background: var(--fondo);
-}
-a.tag:hover { border-color: var(--texto); }
-.tag-talle { min-width: 44px; justify-content: center; }
-
 .boton {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: 48px; padding: 0 20px;
