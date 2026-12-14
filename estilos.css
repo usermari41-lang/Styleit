@@ -174,12 +174,6 @@ h1, h2, h3 { margin: 0; letter-spacing: -0.01em; }
 
 /* Pie */
 .pie { background: var(--gris); margin-top: 72px; padding: 40px 0 0; }
-.pie-fila { display: grid; gap: 28px; padding-bottom: 32px; }
-@media (min-width: 700px) { .pie-fila { grid-template-columns: 2fr 1fr; } }
+.pie-fila { padding-bottom: 28px; }
 .pie-marca { display: flex; flex-direction: column; align-items: flex-start; }
-.pie-marca p { color: var(--suave); margin: 14px 0; max-width: 320px; }
-.pie-columna h3 { font-size: 13px; font-weight: 600; margin-bottom: 10px; }
-.pie-columna ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-.pie-columna a { color: var(--suave); cursor: pointer; }
-.pie-columna a:hover { color: var(--azul); }
 .pie-legal { border-top: 1px solid var(--arena); padding: 14px 20px 24px; color: var(--suave); font-size: 12px; }

@@ -65,7 +65,6 @@
   $("#portada-etiqueta").textContent = tienda.portada?.etiqueta || "";
   $("#portada-titulo").textContent = tienda.portada?.titulo || tienda.nombre;
   $("#portada-texto").textContent = tienda.portada?.texto || "";
-  $("#pie-texto").textContent = tienda.portada?.texto || "";
   $("#pie-legal").textContent = `© ${new Date().getFullYear()} ${tienda.nombre}. Remeras personalizadas.`;
 
   // Si la página guardada no trae el botón flotante, se crea acá.
@@ -100,9 +99,6 @@
   // ---------- Catálogo ----------
   const categorias = ["Todos", ...new Set(disenos.map((d) => d.categoria).filter(Boolean))];
   let categoriaActual = "Todos";
-
-  $("#pie-categorias").innerHTML = categorias.slice(1).map((c) =>
-    `<li><a href="#categoria-${encodeURIComponent(c)}">${escapar(c)}</a></li>`).join("");
 
   function tarjeta(d) {
     return `
