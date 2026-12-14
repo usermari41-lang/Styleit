@@ -1,6 +1,6 @@
 # Styleit · Remeras personalizadas
 
-Landing page con el catálogo de diseños y las remeras disponibles. Se comparte con un link.
+Landing page con el catálogo de diseños de remeras personalizadas. Se comparte con un link.
 
 - Abrir en la computadora: doble clic en `index.html`.
 - Editar diseños, precios y textos: `catalogo.js`.

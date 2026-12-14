@@ -1,7 +1,7 @@
 # Cómo editar la página
 
 Styleit es una landing page simple (HTML, CSS y JavaScript, sin instalar nada).
-Se comparte con un link: el cliente entra y ve la portada, los diseños y las remeras disponibles.
+Se comparte con un link: el cliente entra y ve la portada y los diseños.
 Todo lo que cambia (textos, diseños, precios) está en **`catalogo.js`**.
 
 ## 1. Textos de la tienda
@@ -34,17 +34,11 @@ En `catalogo.js`, al principio (`TIENDA`):
 
 Para quitar un diseño, borrá su línea.
 
-## 3. Remeras disponibles
-
-En `REMERAS` están las remeras lisas (clásica, oversize, etc.) con sus colores.
-Aparecen en la pestaña "Remeras disponibles" y en la ficha de cada diseño, en "Disponible en".
-Si no tienen foto, se dibuja una remera del primer color.
-
-## 4. Ver la página en la computadora
+## 3. Ver la página en la computadora
 
 Abrí `index.html` con doble clic.
 
-## 5. Publicar y obtener el link
+## 4. Publicar y obtener el link
 
 La página se publica gratis con **GitHub Pages**:
 
@@ -57,6 +51,5 @@ Ese es el link que le pasás al cliente o ponés en tu estado.
 ## Links directos
 
 - Al catálogo: `.../Styleit/#catalogo`
-- A las remeras lisas: `.../Styleit/#remeras`
 - A una categoría: `.../Styleit/#categoria-Anime`
 - A un diseño: `.../Styleit/#diseno-tokyo-ghoul` (usa el `id` del diseño)
