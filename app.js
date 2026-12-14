@@ -87,10 +87,8 @@
   }
 
   if (numeroWhatsapp) {
-    $("#portada-whatsapp").href = linkWhatsapp(mensajeGeneral);
     $("#whatsapp-flotante").href = linkWhatsapp(mensajeGeneral);
   } else {
-    $("#portada-whatsapp").hidden = true;
     $("#whatsapp-flotante").hidden = true;
   }
 
