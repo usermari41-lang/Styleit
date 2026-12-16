@@ -26,8 +26,18 @@ window.TIENDA = {
 // Si se deja vacío, no se muestra precio.
 // "etiqueta" es opcional: "Nuevo", "Más vendido", etc.
 window.DISENOS = [
+  { id: "death-note", nombre: "Death Note", categoria: "Anime", imagen: "imagenes/death-note.jpg",
+    descripcion: "Ilustración gótica grande en negro sobre remera crema.", precio: "", etiqueta: "Nuevo" },
+  { id: "parasyte", nombre: "Parasyte", categoria: "Anime", imagen: "imagenes/parasyte.jpg",
+    descripcion: "Viñetas del manga y la frase “Maybe humans are the closest thing to demons alive”.", precio: "", etiqueta: "Nuevo" },
+  { id: "linterna-verde", nombre: "Are you afraid?", categoria: "Cómics", imagen: "imagenes/linterna-verde.jpg",
+    descripcion: "Logo en verde en el pecho y retrato con la frase en la espalda.", precio: "", etiqueta: "Nuevo" },
+  { id: "anti-social-club", nombre: "Anti Social Social Club", categoria: "Streetwear", imagen: "imagenes/anti-social-club.jpg",
+    descripcion: "Texto chico en el pecho y grande en la espalda.", precio: "", etiqueta: "Nuevo" },
+  { id: "chica-gotica", nombre: "Chica gótica", categoria: "Dark", imagen: "imagenes/chica-gotica.jpg",
+    descripcion: "Figura y letras góticas en blanco sobre negro.", precio: "", etiqueta: "Nuevo" },
   { id: "tokyo-fuji", nombre: "Tokyo Fuji", categoria: "Japón", imagen: "imagenes/tokyo-fuji.jpg",
-    descripcion: "Monte Fuji, pagoda y viñetas japonesas en la espalda.", precio: "", etiqueta: "Nuevo" },
+    descripcion: "Monte Fuji, pagoda y viñetas japonesas en la espalda.", precio: "" },
   { id: "afiche-japones", nombre: "Afiche japonés retro", categoria: "Japón", imagen: "imagenes/afiche-japones.jpg",
     descripcion: "Publicidad japonesa vintage en tono crema.", precio: "" },
   { id: "oyasumi", nombre: "Oyasumi", categoria: "Japón", imagen: "imagenes/oyasumi.jpg",
